@@ -1,0 +1,624 @@
+* {
+    margin: 0;
+    padding: 0;
+  }
+
+.container {
+    width: 100%;
+    margin: auto;
+}
+
+.parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+    padding: 25px 0;
+}
+
+.parent .main1 h4 {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.parent .main2 ul {
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+}
+
+.parent .main2 li {
+    font-size: 12px;
+}
+
+.parent .main3 p {
+    font-size: 14px;
+}
+
+.parent .main4 {
+    font-size: 20px;
+}
+
+.parent1 {
+    width: 85%;
+    margin: auto;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.parent1 .main1 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.parent1 .main1 h2 {
+    color: brown;
+    font-size: 25px;
+}
+
+.parent1 .main1 h1 {
+    font-size: 38px;
+    margin-top: 0px;
+}
+
+.parent1 .main2 {
+    width: 100%;
+    text-align: center;
+}
+
+.parent1 .main2 .two {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.parent1 .main2 .two img {
+    width: 40%;
+}
+
+.parent1 .main2 .two i {
+    font-size: 25px;
+}
+
+.parent1 .main2 .one {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.parent1 .main2 .one h1 {
+    font-size: 20px;
+    margin-bottom: 0px;
+}
+
+.parent1 .main2 .one p {
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 12px;
+}
+
+.parent1 .details {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    font-size: 14px;
+}
+.parent2 {
+    width: 85%;
+    margin: auto;
+    padding: 80px 0;
+}
+
+.parent2 .main1 {
+    width: 50%;
+    margin-bottom: 45px;
+}
+
+.parent2 .main1 h1 {
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.parent2 .main1 p {
+    color: gray;
+    font-size: 14px;
+   text-align: left;
+}
+
+.parent2 .main2 {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.parent2 .main2 .one{
+    width: 30%;
+    text-align: center;
+}
+.parent2 .main2 .two{
+    width: 30%;
+    text-align: center;
+}
+.parent2 .main2 .three {
+    width: 30%;
+    text-align: center;
+}
+
+.parent2 .main2 .one img {
+    width:250px;
+    height:250px;
+    object-fit: cover;
+    margin:auto;
+}
+.parent2 .main2 .two img{
+    width: 250px;
+    height:250px;
+    object-fit: cover;
+     margin:auto;
+
+}
+.parent2 .main2 .three img{
+    width: 250px;
+    height:250px;
+    object-fit: cover;
+    margin:auto;
+
+}
+.parent2 .main2 h3 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+.parent2 .main2 p{
+    font-weight:bold;
+    color:black;
+    text-align: center;
+    font-size: 25px;
+     margin-bottom: 2px;
+    margin-top: 15px;
+
+}
+
+
+.parent2 .main3 {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 25px;
+}
+
+
+.parent3 {
+    background-image: url(cushion.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    padding: 100px 0;
+}
+
+.parent3 .main1 {
+    width: 65%;
+    margin: auto;
+    padding: 45px;
+    background-color: white;
+    text-align: center;
+}
+
+.parent3 .main1 p {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.parent3 .main1 h3 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.parent4 {
+    width: 85%;
+    margin: auto;
+    padding: 75px 0;
+    text-align: center;
+}
+
+.parent4 .main1 h2 {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.parent4 .main2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.parent4 input {
+    width: 350px;
+    padding: 15px;
+    border: 1px solid lightgray;
+    font-size: 14px;
+}
+
+.parent4 button {
+    padding: 15px 25px;
+    background-color: black;
+    color: white;  
+}
+.parent5 {
+    width: 86%;
+    background-color: #252a2e;
+    color: white;
+    padding: 65px 7%;
+}
+.parent5 .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.parent5 .main1 {
+    width: 20%;
+}
+
+.parent5 .main1 h4 {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.parent5 .main2 {
+    width: 80%;
+}
+
+.parent5 .main2 ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    list-style-type: none;
+}
+
+.parent5 .main2 li {
+    font-size: 13px;
+}
+.parent5 .middle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 90px;
+}
+
+.parent5 .main3 {
+    width: 60%;
+}
+
+.parent5 .main3 h1 {
+    font-size: 45px;
+    font-weight: normal;
+}
+
+.parent5 .main4 {
+    width: 40%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.parent5 .main4 div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid gray;
+}
+.parent5 .contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 65px;
+}
+.parent5 .main5 {
+    width: 60%;
+}
+
+.parent5 .main5 p {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.parent5 .main5 h2 {
+    font-size: 23px;
+    font-weight: normal;
+}
+
+.parent5 .main6 {
+    width: 40%;
+    text-align: right;
+}
+
+.parent5 .main6 button {
+    padding: 14px 30px;
+    color: white;
+    background-color: black;
+    border: 1px solid white;
+}
+.parent5 .bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    border-top: 1px solid gray;
+    margin-top: 65px;
+    padding-top: 20px;
+}
+
+.parent5 .main7 {
+    width: 60%;
+    font-size: 12px;
+    
+}
+
+.parent5 .main8 {
+    width: 40%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+    font-size: 12px;
+}
+
+.download {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    padding: 15px 22px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+@media screen and (min-width: 320px) and (max-width: 468px) {
+.parent {
+        width: 90%;
+        padding: 18px 0;
+}
+
+.parent .main2 {
+        display: none;
+}
+
+.parent .main3 {
+        display: none;
+}
+
+.parent .main4 {
+        font-size: 22px;
+}
+.parent1 {
+        width: 90%;
+        padding: 30px 0;
+    }
+
+.parent1 .main1 h2 {
+        font-size: 20px;
+}
+
+.parent1 .main1 h1 {
+        font-size: 28px;
+}
+
+.parent1 .main2 .two {
+        gap: 12px;
+ }
+
+.parent1 .main2 .two img {
+        width: 65%;
+}
+.parent1 .main2 .two i {
+        font-size: 16px;
+}
+.parent1 .main2 .one {
+        margin-top: 20px;
+}
+.parent1 .main2 .one h1 {
+        font-size: 16px;
+}
+.parent1 .main2 .one p {
+        font-size: 21px;
+}
+.parent1 .details {
+        padding: 11px 22px;
+        font-size: 13px;
+}
+.parent2 {
+        width: 90%;
+        padding: 45px 0;
+    }
+.parent2 .main1 {
+        width: 100%;
+        margin-bottom: 30px;
+ }
+.parent2 .main1 h1 {
+        font-size: 30px;
+        margin-bottom: 15px;
+ }
+
+.parent2 .main1 p {
+        font-size: 13px;
+}
+
+.parent2 .main2 {
+        display: block;
+       text-align: center;
+   }
+.parent2 .main2 .one{
+width: 100%;
+        text-align: center;
+        margin-bottom: 45px;
+    }
+.parent2 .main2 .two{
+    width: 100%;
+        text-align: center;
+         margin-bottom: 45px;
+    }
+.parent2 .main2 .three {
+        width: 100%;
+        text-align: center;
+         margin-bottom: 45px;
+    }
+.parent2 .main2 .one img{
+         width: 100%;
+        max-width: 250px;
+        height: 220px;
+    }
+.parent2 .main2 .two img{
+         width: 100%;
+        max-width: 250px;
+        height: 220px;
+    }
+.parent2 .main2 .three img {
+        width: 100%;
+        max-width: 250px;
+        height: 220px;
+    }
+.parent2 .main2 h3 {
+        font-size: 17px;
+    }
+.parent2 .main2 p {
+        font-size: 20px;
+}
+.parent2 .main3 {
+        margin-top: 25px;
+ }
+.parent3 {
+        padding: 45px 0;
+        background-position: center;
+ }
+.parent3 .main1 {
+        width: 85%;
+        padding: 20px;
+}
+.parent3 .main1 p {
+        font-size: 12px;
+        line-height: 1.6;
+}
+.parent3 .main1 h3 {
+        font-size: 16px;
+}
+.parent4 {
+        width: 90%;
+        padding: 45px 0;
+}
+.parent4 .main1 h2 {
+        font-size: 22px;
+}
+.parent4 .main2 {
+        display: block;
+        text-align: center;
+        }
+.parent4 input {
+        width: 90%;
+        margin-bottom: 12px;
+       
+    }
+
+.parent4 button {
+        padding: 13px 25px;
+    }
+.parent5 {
+        width: 86%;
+        padding: 35px 7%;
+    }    
+.parent5 .top {
+        display:block;
+    }
+
+.parent5 .main1{
+    width:100%;
+    margin-bottom:25px;
+}
+.parent5 .main2 {
+        width: 100%;
+         margin-bottom:25px;
+    }
+
+.parent5 .main2 ul {
+        display: block;
+        list-style-type: none; 
+    }
+.parent5 .main2 li{
+    margin-bottom: 15px;
+}
+.parent5 .middle {
+        display: block;
+    }
+.parent5 .main3{
+    width:100%;
+     margin-bottom:25px;
+}
+.parent5 .main4 {
+        width: 100%;
+         margin-bottom:25px;
+}
+.parent5 .main3 h1 {
+        font-size: 30px;
+}
+.parent5 .main4 {
+        justify-content: flex-start;
+        gap: 12px;
+    }
+    
+.parent5 .contact {
+        display: block;
+    }
+.parent5 .main5{
+     width: 100%;
+      margin-bottom:25px;
+        text-align: left;
+}
+.parent5 .main6 {
+        width: 100%;
+         margin-bottom:25px;
+        text-align: left;
+    }
+
+.parent5 .main5 h2 {
+        font-size: 20px;
+    }
+
+.parent5 .bottom {
+        display: block;
+    }
+
+.parent5 .main7{
+    width:100%;
+     margin-bottom:25px;
+}
+.parent5 .main8 {
+        width: 100%;
+         margin-bottom:25px;
+    }
+
+.download {
+        right: 12px;
+        bottom: 12px;
+        padding: 11px 15px;
+        font-size: 12px;
+    }
+
+}
+}
+
+
+
+
+
